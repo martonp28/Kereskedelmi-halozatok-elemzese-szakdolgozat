@@ -13,4 +13,4 @@ Ebben a mappában található minden olyan nyers, hivatalos statisztikai forrás
   - Labor_Force-Total_2026071702452.xlsx: Munkaerő nagysága 2015-2024
   - e8151_2138355462.csv: A high-tech export változó előállításához szükséges kereskedelmi adatok 2015-2024
 
-
+Az adatok előkészítését a 1_adatok elokeszitese.ipynb Python kóddal lehet reprodukálni. A notebook tartalmazza az adattisztítást, az elemzett országkör kiválasztását, illetve a PPML-hez használt adatbázis és az ML-ERGM-ben alkalmazott szomszédsági mátrixok és adatbázisok előállítását.
